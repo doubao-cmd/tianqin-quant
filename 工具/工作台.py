@@ -74,9 +74,9 @@ PY_回滚 = os.path.join(_HERE, "回滚.py")
 PY_汇总报告 = os.path.join(_HERE, "汇总报告.py")
 
 MD_三段对照 = os.path.join(根, "回测结果", "06_MA13超短线", "三段对照_20261010.md")
-HTML_项目路线 = os.path.join(根, "项目仓库_可打勾路线.html")
-HTML_基础补强 = os.path.join(根, "基础补强_可打勾路线.html")
-HTML_学习目录 = os.path.join(根, "量化职场学习路线图.html")
+HTML_项目路线 = os.path.join(根, "文档", "项目仓库_可打勾路线.html")
+HTML_基础补强 = os.path.join(根, "文档", "基础补强_可打勾路线.html")
+HTML_学习目录 = os.path.join(根, "文档", "量化职场学习路线图.html")
 README = os.path.join(根, "README.md")
 
 # ---- 复盘工具（阶段 7）★★ 这里是唯一"跨 venv"的地方，改前先读 _启复盘 的注释 ----
